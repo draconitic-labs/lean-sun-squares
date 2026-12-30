@@ -1,0 +1,10 @@
+name = "sun_squares"
+defaultTargets = ["Sun"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Sun"
